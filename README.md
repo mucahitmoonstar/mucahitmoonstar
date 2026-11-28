@@ -3,15 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213"><img src="linkedin.svg" width="30%" alt="LinkedIn" /></a>
-  <a href="https://github.com/mucahitmoonstar?tab=repositories"><img src="repositories.svg" width="30%" alt="All repositories" /></a>
-  <a href="https://orcid.org/0009-0006-2962-5313"><img src="orcid.svg" width="30%" alt="ORCID" /></a>
+  <a href="https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213"><img src="v3-linkedin.png" width="32%" alt="LinkedIn — Professional profile" /></a>
+  <a href="https://github.com/mucahitmoonstar?tab=repositories"><img src="v3-repositories.png" width="32%" alt="All repositories" /></a>
+  <a href="https://orcid.org/0009-0006-2962-5313"><img src="v3-orcid.png" width="32%" alt="ORCID — Research identity" /></a>
 </p>
 
-<h2><img src="section-01.svg" alt="About me" width="100%" /></h2>
-Computer engineering graduate interested in applied artificial intelligence, data science, software systems and algorithm performance. I enjoy turning ideas into working prototypes and exploring how technology can solve practical problems.
+<p><img src="v3-about-heading.png" width="100%" alt="About me" /></p>
+<p><img src="v3-about.png" width="100%" alt="Computer engineering graduate exploring applied AI, data science, software systems and algorithm performance, turning ideas into working prototypes." /></p>
 
-<h2><img src="section-02.svg" alt="Selected work" width="100%" /></h2>
+<p><img src="v3-work-heading.png" alt="Selected work" width="100%" /></p>
 
 <p align="center">
   <a href="https://github.com/mucahitmoonstar/moonstar-website"><img src="moonstar-technology.png" width="49%" alt="MoonStar Technology — Full-stack digital life platform" /></a>
@@ -46,29 +46,14 @@ Computer engineering graduate interested in applied artificial intelligence, dat
 
 </details>
 
-<h2><img src="section-03.svg" alt="Research &amp; achievements" width="100%" /></h2>
-<p align="center">
-  <img src="bionode.png" width="49%" alt="BioNode — First place, Digital Transformation for Climate Ideathon, 2026" />
-  <img src="stais.png" width="49%" alt="STAIS — Second place, T3 Scholars Idea Marathon, 2025" />
-</p>
-<p align="center">
-  <img src="teknofest.png" width="49%" alt="TEKNOFEST — Finalist, Technology for Humanity / Social Innovation, 2023" />
-  <img src="research.png" width="49%" alt="MoonStar research — Conference paper on block-based integer multiplication, 2026" />
-</p>
+<p><img src="v3-recognition-heading.png" alt="Research &amp; recognition" width="100%" /></p>
 
-<h2><img src="section-04.svg" alt="Technology" width="100%" /></h2>
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-24272e?style=flat-square&amp;logo=python&amp;logoColor=e9d5b8" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-24272e?style=flat-square&amp;logo=cplusplus&amp;logoColor=e9d5b8" />
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-24272e?style=flat-square&amp;logo=typescript&amp;logoColor=e9d5b8" />
-  <img alt="React" src="https://img.shields.io/badge/React-24272e?style=flat-square&amp;logo=react&amp;logoColor=e9d5b8" />
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-24272e?style=flat-square&amp;logo=pytorch&amp;logoColor=e9d5b8" />
-  <img alt="TensorFlow" src="https://img.shields.io/badge/TensorFlow-24272e?style=flat-square&amp;logo=tensorflow&amp;logoColor=e9d5b8" />
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-24272e?style=flat-square&amp;logo=linux&amp;logoColor=e9d5b8" />
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-24272e?style=flat-square&amp;logo=docker&amp;logoColor=e9d5b8" />
-  <img alt="Git" src="https://img.shields.io/badge/Git-24272e?style=flat-square&amp;logo=git&amp;logoColor=e9d5b8" />
-</p>
+<p><img src="v3-milestone-1.png" width="100%" alt="BioNode — First place, Digital Transformation for Climate Ideathon (2026). Edge AI and environmental monitoring concept." /></p>
+<p><img src="v3-milestone-2.png" width="100%" alt="STAIS — Second place, T3 Scholars Idea Marathon (2025). Emergency preliminary triage concept." /></p>
+<p><img src="v3-milestone-3.png" width="100%" alt="TEKNOFEST — Finalist, Technology for Humanity / Social Innovation (2023). AI and VR concept for dyslexia." /></p>
+<p><img src="v3-milestone-4.png" width="100%" alt="MoonStar Research — Conference paper on performance analysis of block-based integer multiplication on modern architectures (2026)." /></p>
 
+<p><img src="v3-technology-heading.png" width="100%" alt="Technology" /></p>
+<p><img src="v3-toolkit.png" width="100%" alt="Python, C++, TypeScript, PyTorch, TensorFlow, data science, React, Linux, Docker and Git" /></p>
 
-<p align="center"><img src="moonstar-footer.png" alt="A night sky above the mountains" width="100%" /></p>
-<p align="center"><sub>MoonStar · Keep building, keep learning.</sub></p>
+<p align="center"><img src="v3-footer.png" width="100%" alt="MoonStar — Keep building. Keep learning." /></p>
