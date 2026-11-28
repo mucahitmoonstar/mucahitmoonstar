@@ -92,14 +92,12 @@ I’m Mücahit Ayyıldız, a computer engineer. I build tools that turn images a
 
 </details>
 
-## Technology stack
+## Languages & tools
 
-| Area | Tools |
-| :--- | :--- |
-| **Programming languages** | `Python` · `C++` · `TypeScript` |
-| **Machine learning** | `PyTorch` · `TensorFlow` |
-| **Web development** | `React` |
-| **Development environment** | `Linux` · `Docker` · `Git` |
+<picture>
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/mucahitmoonstar/mucahitmoonstar/main/moonstar-tools-compact.webp" />
+  <img src="moonstar-tools.webp" width="100%" alt="Languages: Python, C++, TypeScript. Machine learning: PyTorch, TensorFlow. Web development: React. Development environment: Linux, Docker, Git." />
+</picture>
 
 <details>
 <summary><strong>Research &amp; awards</strong></summary>
