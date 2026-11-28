@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="moonstar-anime-motion.webp" alt="Animated anime scene of a developer at a laptop in a moonlit study" width="100%" />
+  <img src="moonstar-anime-character.avif" alt="Animated anime developer blinking and moving in a moonlit study" width="100%" />
 </p>
 
 # Mücahit Ayyıldız
