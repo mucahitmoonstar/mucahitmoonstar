@@ -1,12 +1,14 @@
 <p align="center">
-  <img src="moonstar-workspace.jpg" alt="Moonlit workspace with a laptop and a softly lit skyline" width="100%" />
+  <img src="moonstar-anime-hd.png" alt="Anime illustration of a developer at a laptop in a moonlit study" width="100%" />
 </p>
 
 # Mücahit Ayyıldız
 
-**Computer Engineer · Applied AI · Software Systems**
+**Computer Engineer focused on applied AI, software systems, and algorithm performance**
 
-I build software prototypes and evaluate how they perform, from image classification and speech transcription to algorithm benchmarks.
+I build software that turns research ideas into working tools. My projects include a plant disease classifier built with EfficientNetV2, a speech transcription and subtitle tool built with Whisper, and a full-stack platform for everyday digital workflows.
+
+I also study how algorithms perform on modern hardware. My research on block-based integer multiplication uses benchmarks to understand where implementation choices make a measurable difference.
 
 [LinkedIn](https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213) · [ORCID](https://orcid.org/0009-0006-2962-5313) · [Repositories](https://github.com/mucahitmoonstar?tab=repositories)
 
