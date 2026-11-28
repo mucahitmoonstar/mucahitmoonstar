@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="moonstar-continuous.avif" alt="Animated anime developer looking from Earth to his laptop, typing, then looking outside again" width="100%" />
+  <img src="moonstar-observatory-still.png" alt="Anime illustration of a developer at a laptop overlooking Earth, the Moon and a snow-capped mountain" width="100%" />
 </p>
 
 # Mücahit Ayyıldız
@@ -10,7 +10,7 @@ I build software that turns research ideas into working tools. My projects inclu
 
 I also study how algorithms perform on modern hardware. My research on block-based integer multiplication uses benchmarks to understand where implementation choices make a measurable difference.
 
-[LinkedIn](https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213) · [ORCID](https://orcid.org/0009-0006-2962-5313) · [Repositories](https://github.com/mucahitmoonstar?tab=repositories) · [Watch the animation](moonstar-continuous.mp4)
+[LinkedIn](https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213) · [ORCID](https://orcid.org/0009-0006-2962-5313) · [Repositories](https://github.com/mucahitmoonstar?tab=repositories)
 
 ## Selected work
 
