@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="moonstar-editorial-cover.png" alt="Mücahit Ayyıldız, Computer Engineer. Anime illustration of a developer looking out at Earth, the Moon and a snow-capped mountain." width="100%" />
+  <img src="moonstar-editorial-cover.webp" alt="Mücahit Ayyıldız, Computer Engineer. Anime illustration of a developer looking out at Earth, the Moon and a snow-capped mountain." width="100%" />
 </p>
 
 # Applied AI & software systems
