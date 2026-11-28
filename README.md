@@ -1,26 +1,32 @@
 <p align="center">
-  <img src="moonstar-banner.jpg" alt="Mücahit Ayyıldız — Computer Engineer, AI, Data, Software. Moonlit anime-inspired illustration." width="100%" />
+  <img src="moonstar-banner.png" alt="Mücahit Ayyıldız — Computer Engineer · AI · Data · Software, cosmic moonlit anime study" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/mucahitmoonstar?tab=repositories">All repositories</a>
+  <a href="https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213"><img src="linkedin.svg" width="30%" alt="LinkedIn" /></a>
+  <a href="https://github.com/mucahitmoonstar?tab=repositories"><img src="repositories.svg" width="30%" alt="All repositories" /></a>
+  <a href="https://orcid.org/0009-0006-2962-5313"><img src="orcid.svg" width="30%" alt="ORCID" /></a>
 </p>
 
-## About me
-
+<h2><img src="section-01.svg" alt="About me" width="100%" /></h2>
 Computer engineering graduate interested in applied artificial intelligence, data science, software systems and algorithm performance. I enjoy turning ideas into working prototypes and exploring how technology can solve practical problems.
 
-## Selected work
+<h2><img src="section-02.svg" alt="Selected work" width="100%" /></h2>
 
-| Project | Focus |
-| :--- | :--- |
-| [MoonStar Technology](https://github.com/mucahitmoonstar/moonstar-website) | Full-stack digital life platform |
-| [MoonStar CyberAI](https://github.com/mucahitmoonstar/moonstar-CyberAI) | AI-assisted code review and defensive security analysis |
-| [Tomato Disease Detection](https://github.com/mucahitmoonstar/Tomato-Disease-Detection) | Image classification with EfficientNetV2 |
-| [Whisper](https://github.com/mucahitmoonstar/WISPER) | Audio transcription and subtitle generation |
-| [Stock Price Prediction](https://github.com/mucahitmoonstar/Stock-Price-Prediction) | LSTM time-series experiments |
-| [Gabor Filter Texture Analysis](https://github.com/mucahitmoonstar/GORUNTU_ISLEME) | Image processing and texture analysis |
+<p align="center">
+  <a href="https://github.com/mucahitmoonstar/moonstar-website"><img src="moonstar-technology.png" width="49%" alt="MoonStar Technology — Full-stack digital life platform" /></a>
+  <a href="https://github.com/mucahitmoonstar/moonstar-CyberAI"><img src="moonstar-cyberai.png" width="49%" alt="MoonStar CyberAI — AI-assisted code review and defensive security analysis" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection"><img src="tomato-disease.png" width="49%" alt="Tomato Disease Detection — Image classification with EfficientNetV2" /></a>
+  <a href="https://github.com/mucahitmoonstar/WISPER"><img src="whisper.png" width="49%" alt="Whisper — Audio transcription and subtitle generation" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/mucahitmoonstar/Stock-Price-Prediction"><img src="stock-price.png" width="49%" alt="Stock Price Prediction — LSTM time-series experiments" /></a>
+  <a href="https://github.com/mucahitmoonstar/GORUNTU_ISLEME"><img src="gabor-filter.png" width="49%" alt="Gabor Filter Texture Analysis — Image processing and texture analysis" /></a>
+</p>
 
 <details>
 <summary>Explore more projects</summary>
@@ -40,15 +46,17 @@ Computer engineering graduate interested in applied artificial intelligence, dat
 
 </details>
 
-## Research & achievements
+<h2><img src="section-03.svg" alt="Research &amp; achievements" width="100%" /></h2>
+<p align="center">
+  <img src="bionode.png" width="49%" alt="BioNode — First place, Digital Transformation for Climate Ideathon, 2026" />
+  <img src="stais.png" width="49%" alt="STAIS — Second place, T3 Scholars Idea Marathon, 2025" />
+</p>
+<p align="center">
+  <img src="teknofest.png" width="49%" alt="TEKNOFEST — Finalist, Technology for Humanity / Social Innovation, 2023" />
+  <img src="research.png" width="49%" alt="MoonStar research — Conference paper on block-based integer multiplication, 2026" />
+</p>
 
-- **BioNode** — First place, Digital Transformation for Climate Ideathon (2026). Edge AI and environmental monitoring concept; system architecture and technical development.
-- **STAIS** — Second place, T3 Scholars Idea Marathon (2025).
-- **TEKNOFEST** — Finalist, Technology for Humanity / Social Innovation (2023).
-- **MoonStar research** — Conference paper on the performance of block-based integer multiplication on modern architectures (2026).
-
-## Technology
-
+<h2><img src="section-04.svg" alt="Technology" width="100%" /></h2>
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-24272e?style=flat-square&amp;logo=python&amp;logoColor=e9d5b8" />
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-24272e?style=flat-square&amp;logo=cplusplus&amp;logoColor=e9d5b8" />
@@ -61,6 +69,6 @@ Computer engineering graduate interested in applied artificial intelligence, dat
   <img alt="Git" src="https://img.shields.io/badge/Git-24272e?style=flat-square&amp;logo=git&amp;logoColor=e9d5b8" />
 </p>
 
----
 
+<p align="center"><img src="moonstar-footer.png" alt="A night sky above the mountains" width="100%" /></p>
 <p align="center"><sub>MoonStar · Keep building, keep learning.</sub></p>
