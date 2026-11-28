@@ -1,16 +1,37 @@
 <p align="center">
-  <img src="moonstar-observatory-still.png" alt="Anime illustration of a developer at a laptop overlooking Earth, the Moon and a snow-capped mountain" width="100%" />
+  <img src="moonstar-editorial-cover.png" alt="Mücahit Ayyıldız, Computer Engineer. Anime illustration of a developer looking out at Earth, the Moon and a snow-capped mountain." width="100%" />
 </p>
 
-# Mücahit Ayyıldız
+# Applied AI & software systems
 
-**Computer Engineer focused on applied AI, software systems, and algorithm performance**
-
-I build software that turns research ideas into working tools. My projects include a plant disease classifier built with EfficientNetV2, a speech transcription and subtitle tool built with Whisper, and a full-stack platform for everyday digital workflows.
-
-I also study how algorithms perform on modern hardware. My research on block-based integer multiplication uses benchmarks to understand where implementation choices make a measurable difference.
+I’m Mücahit Ayyıldız, a computer engineer. I build tools that turn images and audio into useful information, and I benchmark algorithms to understand how they perform on modern hardware.
 
 [LinkedIn](https://tr.linkedin.com/in/m%C3%BCcahit-ayyildiz-132629213) · [ORCID](https://orcid.org/0009-0006-2962-5313) · [Repositories](https://github.com/mucahitmoonstar?tab=repositories)
+
+## From input to result
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection"><img src="moonstar-vision-panel.webp" width="100%" alt="Anime illustration of a tomato leaf on a scanning workbench" /></a>
+      <br><strong>Image → classification</strong>
+      <br>I trained EfficientNetV2-Small in PyTorch to classify photos of tomato leaves into healthy and disease categories.
+      <br><a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection">Tomato Disease Detection</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://github.com/mucahitmoonstar/WISPER"><img src="moonstar-audio-panel.webp" width="100%" alt="Anime illustration of a microphone, waveform and subtitle strips" /></a>
+      <br><strong>Audio → subtitles</strong>
+      <br>I built a tool that transcribes recorded speech and turns it into subtitles using Whisper.
+      <br><a href="https://github.com/mucahitmoonstar/WISPER">Whisper project</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://orcid.org/0009-0006-2962-5313"><img src="moonstar-research-panel.webp" width="100%" alt="Anime illustration of a processor and grouped numerical blocks" /></a>
+      <br><strong>Algorithm → benchmark</strong>
+      <br>I study how implementation choices affect the performance of block-based integer multiplication on modern architectures.
+      <br><a href="https://orcid.org/0009-0006-2962-5313">Research profile</a>
+    </td>
+  </tr>
+</table>
 
 ## Selected work
 
@@ -31,7 +52,7 @@ I also study how algorithms perform on modern hardware. My research on block-bas
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection"><img src="tomato-disease.png" width="100%" alt="Tomato Disease Detection — Image classification with EfficientNetV2" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection">Tomato Disease Detection</a></strong>
-      <br><sub>Plant disease classification with EfficientNetV2.</sub>
+      <br><sub>Tomato leaf classification with EfficientNetV2-Small.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/WISPER"><img src="whisper.png" width="100%" alt="Whisper — Audio transcription and subtitle generation" /></a>
