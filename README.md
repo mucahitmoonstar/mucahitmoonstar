@@ -92,15 +92,21 @@ I’m Mücahit Ayyıldız, a computer engineer. I build tools that turn images a
 
 </details>
 
-## Research & recognition
+## Technology stack
+
+| Area | Tools |
+| :--- | :--- |
+| **Programming languages** | `Python` · `C++` · `TypeScript` |
+| **Machine learning** | `PyTorch` · `TensorFlow` |
+| **Web development** | `React` |
+| **Development environment** | `Linux` · `Docker` · `Git` |
+
+<details>
+<summary><strong>Research &amp; awards</strong></summary>
 
 - **2026 · BioNode.** First place at the Digital Transformation for Climate Ideathon for an edge AI and environmental monitoring concept.
 - **2026 · MoonStar Research.** Conference paper on the performance of block-based integer multiplication on modern architectures.
 - **2025 · STAIS.** Second place at the T3 Scholars Idea Marathon for an emergency triage concept.
 - **2023 · TEKNOFEST.** Finalist in Technology for Humanity / Social Innovation for an AI and VR concept for dyslexia.
 
-## Technology
-
-**Languages** · Python, C++, TypeScript  
-**Applied AI** · PyTorch, TensorFlow, data science  
-**Software** · React, Linux, Docker, Git
+</details>
