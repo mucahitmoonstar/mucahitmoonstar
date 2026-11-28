@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="moonstar-banner.png" alt="MoonStar banner showing a moonlit workspace" width="100%" />
+  <img src="moonstar-workspace.jpg" alt="Moonlit workspace with a laptop and a softly lit skyline" width="100%" />
 </p>
 
 # Mücahit Ayyıldız
