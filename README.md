@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/mucahitmoonstar/mucahitmoonstar/main/moonstar-anime-hd.png" />
-    <img src="moonstar-anime-motion.webp" alt="Animated anime scene of a developer at a laptop in a moonlit study" width="100%" />
-  </picture>
+  <img src="moonstar-anime-motion.webp" alt="Animated anime scene of a developer at a laptop in a moonlit study" width="100%" />
 </p>
 
 # Mücahit Ayyıldız
