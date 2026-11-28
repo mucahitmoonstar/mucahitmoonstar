@@ -38,39 +38,35 @@ I’m Mücahit Ayyıldız, a computer engineer. I build tools that turn images a
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mucahitmoonstar/moonstar-website"><img src="moonstar-technology.png" width="100%" alt="MoonStar Technology — Full-stack digital life platform" /></a>
-      <br><strong><a href="https://github.com/mucahitmoonstar/moonstar-website">MoonStar Technology</a></strong>
-      <br><sub>Full-stack platform for digital life.</sub>
-    </td>
-    <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/moonstar-CyberAI"><img src="moonstar-cyberai.png" width="100%" alt="MoonStar CyberAI — AI-assisted code review and defensive security analysis" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/moonstar-CyberAI">MoonStar CyberAI</a></strong>
       <br><sub>AI-assisted code review and defensive security analysis.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection"><img src="tomato-disease.png" width="100%" alt="Tomato Disease Detection — Image classification with EfficientNetV2" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/Tomato-Disease-Detection">Tomato Disease Detection</a></strong>
       <br><sub>Tomato leaf classification with EfficientNetV2-Small.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/WISPER"><img src="whisper.png" width="100%" alt="Whisper — Audio transcription and subtitle generation" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/WISPER">Whisper</a></strong>
       <br><sub>Audio transcription and subtitle generation.</sub>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/Stock-Price-Prediction"><img src="stock-price.png" width="100%" alt="Stock Price Prediction — LSTM time-series experiments" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/Stock-Price-Prediction">Stock Price Prediction</a></strong>
       <br><sub>Time-series experiments with LSTM models.</sub>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mucahitmoonstar/GORUNTU_ISLEME"><img src="gabor-filter.png" width="100%" alt="Gabor Filter Texture Analysis — Image processing and texture analysis" /></a>
       <br><strong><a href="https://github.com/mucahitmoonstar/GORUNTU_ISLEME">Gabor Filter Texture Analysis</a></strong>
       <br><sub>Image texture analysis using Gabor filters.</sub>
     </td>
+    <td width="50%"></td>
   </tr>
 </table>
 
